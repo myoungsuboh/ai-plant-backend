@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(git -C \"C:\\\\project\\\\test-5\\\\backend\" status 2>&1)",
-      "PowerShell(git -C \"C:\\\\project\\\\test-5\\\\frontend\" status 2>&1)"
-    ]
-  }
-}
